@@ -1,0 +1,6 @@
+{
+  "name": "RetailPulse AI – Business Performance & Revenue Intelligence",
+  "description": "Standalone operational retail analytics platform for BrightMart Retail built to ingest, clean, validate, and analyse RetailPulse_AI_Sample_Dataset.xlsx with evidence-backed AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

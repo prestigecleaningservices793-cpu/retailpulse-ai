@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RetailPulse AI – Business Performance & Revenue Intelligence</title>
+    <meta
+      name="description"
+      content="Standalone operational retail analytics platform for BrightMart Retail built to ingest, clean, validate, and analyse RetailPulse_AI_Sample_Dataset.xlsx with evidence-backed AI insights."
+    />
+    <meta property="og:title" content="RetailPulse AI – Business Performance & Revenue Intelligence" />
+    <meta
+      property="og:description"
+      content="Operational retail intelligence platform for BrightMart Retail featuring automated Excel data preparation, validation benchmarks, and grounded AI insights."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var t = window.localStorage.getItem('retailpulse_theme');
+        if (t === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[var(--rp-bg-canvas)] text-[var(--rp-text-primary)] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
